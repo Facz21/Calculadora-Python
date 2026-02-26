@@ -4,8 +4,9 @@ def menu(): #Declaramos esta función para mostrar el menú de operaciones
     print("****CALCULADORA****")
     print("1. Sumar")
     print("2. Restar")
-    print("3. Dividir")
-    print("4. Salir")
+    print("3. Multiplicación")
+    print("4. Dividir")
+    print("5. Salir")
     print("-"*50)
 
 def pedir_numero(mensaje): #Esta función valida que ingresemos numeros solamente
@@ -49,12 +50,12 @@ def calculadora(opcion = None):
         restar()
         print("-"*50)
         calculadora()
-    elif opcion == "3":
+    elif opcion == "4":
         print("-"*50)
         dividir()
         print("-"*50)
         calculadora()
-    elif opcion == "4":
+    elif opcion == "5":
         print("Cerrando aplicación.")
     else:
         print("-"*50)
@@ -62,4 +63,4 @@ def calculadora(opcion = None):
         print("-"*50)
         calculadora()
 
-calculadora()
+calculadora() 
